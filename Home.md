@@ -9,4 +9,4 @@ Here is a list of things that we are working on at the moment:
 - Troubleshooting
 - Theme Planning
 
-Check out the most recent working game here[here](https://game.dwinchi.com/)
+Check out the most recent working game [here](https://game.dwinchi.com/)
