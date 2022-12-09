@@ -4,7 +4,7 @@ You can find the link to Live share [here](https://github.com/Dwinchi/comp-sci-p
 
 It will be updated everyday when I, (Bubbles), am present 
 
-Here is a list of things that we are working on a the moment:
+Here is a list of things that we are working on at the moment:
 - Collision
 - Troubleshooting
 - Theme Planning
