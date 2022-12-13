@@ -1,1 +1,1 @@
-https://prod.liveshare.vsengsaas.visualstudio.com/join?C1611DAD0D8F3FF0BD9B69F74285BA723C02
+https://prod.liveshare.vsengsaas.visualstudio.com/join?3A978F246C39339F742A5A9F79D3998A4B30
