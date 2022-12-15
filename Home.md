@@ -12,6 +12,6 @@ Here is a list of things that we are working on at the moment:
 
 Check out the most recent working game [here](https://game.dwinchi.com/)
 
-[Link to Ogmo Editor](https://github.com/Dwinchi/comp-sci-platformer/wiki/Link-To-Live-Share-(Client-side))
+[Link to Ogmo Editor](https://github.com/Dwinchi/comp-sci-platformer/wiki/Ogmo-Editor)
 
 (Btw to reset the game to the most recent version press Ctrl + F5)
