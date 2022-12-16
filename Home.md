@@ -6,7 +6,7 @@ The wiki will be updated everyday when I, (Bubbles), am present
 
 Here is a list of things that we are working on at the moment:
 
-- Sprite Animations
+- PowerUps
 - Level Design
 - Roadmap
 
