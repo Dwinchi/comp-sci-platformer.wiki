@@ -15,3 +15,8 @@ Check out the most recent working game [here](https://game.dwinchi.com/)
 [Link to LDTK (Level Designer Toolkit)](https://ldtk.io)
 
 (Btw to reset the game to the most recent version press Ctrl + F5)
+
+
+## Weapons
+- Kanabo
+- Hammer
