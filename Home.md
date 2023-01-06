@@ -17,6 +17,6 @@ Check out the most recent working game [here](https://game.dwinchi.com/)
 (Btw to reset the game to the most recent version press Ctrl + F5)
 
 
-## Weapons
+## [Weapons] (https://github.com/Dwinchi/comp-sci-platformer/wiki#weapons)
 - Kanabo
 - Hammer
