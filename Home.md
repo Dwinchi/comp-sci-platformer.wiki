@@ -7,7 +7,7 @@ The wiki will be updated everyday when I, (Bubbles), am present
 Here is a list of things that we are working on at the moment:
 
 - [Weapons](https://github.com/Dwinchi/comp-sci-platformer/wiki#weapons)
-- PowerUps/Items
+- Powerups/Items
 - Level Design
 - Roadmap
 
