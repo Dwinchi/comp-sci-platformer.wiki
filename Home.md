@@ -6,6 +6,7 @@ The wiki will be updated everyday when I, (Bubbles), am present
 
 Here is a list of things that we are working on at the moment:
 
+- [Weapons] (https://github.com/Dwinchi/comp-sci-platformer/wiki#weapons)
 - PowerUps/Items
 - Level Design
 - Roadmap
@@ -17,6 +18,6 @@ Check out the most recent working game [here](https://game.dwinchi.com/)
 (Btw to reset the game to the most recent version press Ctrl + F5)
 
 
-## [Weapons] (https://github.com/Dwinchi/comp-sci-platformer/wiki#weapons)
+## Weapons
 - Kanabo
 - Hammer
